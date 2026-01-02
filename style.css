@@ -1,0 +1,90 @@
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page center */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main container */
+.container {
+    background-color: white;
+    padding: 20px;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Input + add button row */
+.add-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* Input field */
+.input {
+    flex: 1;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons (common style) */
+button {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Add button */
+.add-button {
+    background-color: #28a745;
+    color: white;
+}
+
+/* View & reset section */
+.view-list,
+.reset {
+    margin-bottom: 10px;
+}
+
+/* View button */
+.view-button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+}
+
+/* Reset button */
+.reset button {
+    width: 100%;
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Todo list container */
+.list {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+}
+
+/* Individual todo items */
+.list p {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}

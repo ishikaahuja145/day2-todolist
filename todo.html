@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<head>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="add-item">
+            <input class="input" id ="input" type="text">
+            <button class="add-button" onclick="additem()">
+                add todo
+            </button>
+        </div>
+        <div class="view-list">
+            <button class="view-button" onclick="viewlist()"> 
+                view-list
+            </button>
+        </div>
+        <div class="reset">
+            <button class="reset" onclick="resetList()">
+                reset-list
+            </button>
+        </div>
+        <div class="list">
+           <p id="list"> </p> 
+        </div>
+
+    </div>
+    <script src="logic.js"></script>
+</body>
