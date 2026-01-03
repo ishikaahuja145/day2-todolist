@@ -1,19 +1,24 @@
-let list=[];
+class todo{
+    constructor(task){
+        this.task = task;
+        this.status = false;
+    }
+    togglestatus(){
+        this.status = !this.status;
+    }
+};
+let list = [];
 function additem(){
-    let item = document.getElementById("input").value;
-    list.push(item);
+    let task = document.getElementById("input").value;
+    let l1 = new todo(task);
+    list.push(l1);
 }
 function viewlist(){
+    let view;
+    for(let i = 0; i < list.length;i++){
+        view+=list[i].task;
+        view += '\n';
+    }
     let output = document.getElementById("list");
-    let items = list.join("\n");
-    console.log(items);
-    output.textContent = items;
-}
-function deleteItem(){
-    list.pop();
-}
-function resetList(){
-    list.splice(0);
-    console.log('here is reset');
-    console.log(list);
+    output.textContent = view;
 }
